@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "GTA V",
+    "price": 341500,
+    "image": "/images/GTA_V.png",
+    "category": "Game",
+    "stock": 18,
+    "description": "Tựa game hành động thế giới mở đình đám tại thành phố Los Santos với chế độ cốt truyện và GTA Online."
+  },
+  {
+    "id": 2,
+    "name": "GTA VI",
+    "price": 2000000,
+    "image": "/images/GTA_VI.png",
+    "category": "Game",
+    "stock": 0,
+    "description": "Siêu phẩm thế giới mở thế hệ mới lấy bối cảnh tại Vice City với đồ họa chân thực và bản đồ rộng lớn."
+  },
+  {
+    "id": 3,
+    "name": "GTA IV",
+    "price": 90000,
+    "image": "/images/GTA_IV.png",
+    "category": "Game",
+    "stock": 30,
+    "description": "Phiên bản kinh điển theo chân Niko Bellic khám phá Liberty City với cốt truyện sâu sắc và vật lý chân thực."
+  },
+  {
+    "id": 4,
+    "name": "PlayStation 5 Pro",
+    "price": 3499000,
+    "image": "/images/PS5.jpg",
+    "category": "Thiết bị chơi game",
+    "stock": 2,
+    "description": "Máy chơi game console hiệu năng cao hỗ trợ xuất hình ảnh 4K mượt mà, công nghệ Ray Tracing và ổ cứng SSD tốc độ cao."
+  },
+  {
+    "id": 5,
+    "name": "Tai nghe PlayStation 5",
+    "price": 550000,
+    "image": "/images/tai_nghe_PS5.png",
+    "category": "Thiết bị chơi game",
+    "stock": 5,
+    "description": "Tai nghe không dây tinh chỉnh tối ưu cho âm thanh vòm 3D trên PS5, tích hợp micro kép lọc ồn."
+  },
+  {
+    "id": 6,
+    "name": "Tay cầm PlayStation 5",
+    "price": 1590000,
+    "image": "/images/tay_cam_PS5.png",
+    "category": "Thiết bị chơi game",
+    "stock": 15,
+    "description": "Tay cầm không dây DualSense tích hợp phản hồi xúc giác Haptic Feedback và cò bấm thích ứng Adaptive Triggers."
+  }
+]
